@@ -70,6 +70,27 @@ Today, New York City is one of the most famous and influential cities in the wor
 </table>
  
 <br>
+<table>
+<tr>
+<td>
+<button type="button" id="random-borough">Explore a Random Borough</button>
+
+    <script>
+        const boroughPages = [
+            "manhattan.html",
+            "brooklyn.html",
+            "queens.html",
+            "bronx.html",
+            "staten-island.html"
+        ];
+
+        document.getElementById("random-borough").addEventListener("click", function () {
+            const randomIndex = Math.floor(Math.random() * boroughPages.length);
+            window.location.href = boroughPages[randomIndex];
+        });
+    </script>
+</tr>
+</table>
 <h3>New York City Today!</h3> 
 <p>Welcome to New York City, one of the world's most famous and exciting cities. Known as the Big Apple, NYC is a place of history, culture, architecture, art, entertainment, shopping, and extraordinary food.
 The city has five boroughs, each with its own character:
