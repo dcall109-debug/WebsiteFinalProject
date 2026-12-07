@@ -1,158 +1,203 @@
+<!-- index.html -->
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, 
-initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NYC: Sites, Eats, and Attractions</title>
+    <link rel="stylesheet" type="text/css" href="finalprojectcss.css">
 
-<link rel="stylesheet" type="text/css" href="finalprojectcss.css">
-<title>NYC: Sites, Eats, and Attractions</title>
+    <style>
+        #header h1 {
+            color: white;
+            text-shadow: 1px 1px 2px black, 0 0 10px black, 0 0 2px white;
+        }
 
-<style>
-h1 {
-  color: white;
-  text-shadow: 1px 1px 2px black, 0 0 10px black, 0 0 2px white;
-}
-<button type="button" id="random-borough">Explore a Random Borough</button>
-
-</style>
-
-</head> 
+        @media (max-width: 800px) {
+            #page #centerbody {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
 
 <body>
 
-<div id="header">
-	<h1>New York City: Experience and Learn</h1>
-	<h3>An educational project that leads you through all the boroughs' sites, tastes, and history</h3>
-</div>
+    <div id="header">
+        <h1>New York City: Experience and Learn</h1>
+        <h3>An educational project that leads you through all the boroughs' sites, tastes, and history</h3>
+    </div>
 
-<div id="wallpaper"></div>
-  <script>
-    const row = "NYC ".repeat(50) + "<br>";
-    document.getElementById("wallpaper").innerHTML = row.repeat(50);
-  </script>
+    <div id="wallpaper" aria-hidden="true"></div>
 
-<div id="leftnav">
-<p>Visit all of NYC:</br>
-<ul>
-<li><a href="manhattan.html"><strong>Manhattan</strong></a></li>
-<br>
-<li><a href="queens.html"><strong>Queens</strong></a></li>
-<br>
-<li><a href="brooklyn.html"><strong>Brooklyn</strong></a></li>
-<br>
-<li><a href="bronx.html"><strong>Bronx</strong></a></li>
-<br>
-<li><a href="statenisland.html"><strong>Staten Island</strong></a></li>
-<br>
-<li><a href="index.html"><strong>NYC</strong></a> Back to home page</li>
-<br>
-<br>
-<li><strong><a href="about.html">About</strong></a> Learn more about the creators of <em>NYC: Experience and Learn</em>.
-</li>
-</br>
-</ul>
-</br>
-</div>
+    <div id="page">
 
-<div id="about">
-<h3>A Brief History of New York City</h3>
-New York City has a long and fascinating history that began in 1624, when Dutch settlers established a trading post called New Amsterdam (recognizing that the Lenape People, an indigenous tribe, inhabited the Island). In 1664, the English took control of the settlement and renamed it New York in honor of the Duke of York. Over time, the city grew into an important center for trade, business, and immigration. During the 19th and early 20th centuries, millions of immigrants arrived in New York through Ellis Island, hoping to find better opportunities and a new life.<br>
-<br>
-Today, New York City is one of the most famous and influential cities in the world. It is known for its diverse population, iconic landmarks, and important role in finance, culture, entertainment, and fashion. Landmarks such as the Statue of Liberty, the Empire State Building, and Times Square attract millions of visitors every year. New York City continues to grow and change while remaining an important symbol of opportunity and diversity.<br>
-<br>
-<table>
-<tr>
-<td>
-<img src="images/oldnewyork.jpg" style="max-width: 100%;height: auto,; alt="OldNewYork">
-<br>
-<a href="https://commons.wikimedia.org/wiki/File:The_City_of_New_York_(NYPL_Hades-1803645-1659285).jpg">Scan by NYPL</a>, Public domain, via Wikimedia Commons - A Hand drawn, bird's eye view of the southern tip of Manhattan.
-</td>
-</tr>
-</table>
- 
-<br>
-<table>
-<tr>
-<td>
-<button type="button" id="random-borough">Explore a Random Borough</button>
+        <div id="leftnav">
+            <p>Visit all of NYC:</p>
+            <ul>
+                <li><a href="manhattan.html"><strong>Manhattan</strong></a></li>
+                <li><a href="queens.html"><strong>Queens</strong></a></li>
+                <li><a href="brooklyn.html"><strong>Brooklyn</strong></a></li>
+                <li><a href="bronx.html"><strong>Bronx</strong></a></li>
+                <li><a href="statenisland.html"><strong>Staten Island</strong></a></li>
+                <li><a href="index.html" aria-current="page"><strong>NYC</strong></a> Home</li>
+                <li><a href="about.html"><strong>About</strong></a> Learn more about the creators of <em>NYC: Experience and Learn</em>.</li>
+            </ul>
+        </div>
+
+        <div id="centerbody">
+
+            <div id="history" class="place">
+                <h2>A Brief History of New York City</h2>
+                <div class="place-body">
+                    <table>
+                        <tr>
+                            <td>
+                                <img src="images/oldnewyork.jpg" width="500" alt="Historical drawing of the southern tip of Manhattan from above">
+                                <a href="https://commons.wikimedia.org/wiki/File:The_City_of_New_York_(NYPL_Hades-1803645-1659285).jpg">Scan by NYPL</a>,
+                                public domain, via Wikimedia Commons. A hand-drawn bird's-eye view of the southern tip of Manhattan.
+                            </td>
+                        </tr>
+                    </table>
+
+                    <div class="place-text">
+                        <p>New York City has a long and fascinating history that began in 1624, when Dutch settlers established a trading post called New Amsterdam (recognizing that the Lenape People, an indigenous tribe, inhabited the Island). In 1664, the English took control of the settlement and renamed it New York in honor of the Duke of York. Over time, the city grew into an important center for trade, business, and immigration. During the 19th and early 20th centuries, millions of immigrants arrived in New York through Ellis Island, hoping to find better opportunities and a new life.</p>
+
+                        <p>Today, New York City is one of the most famous and influential cities in the world. It is known for its diverse population, iconic landmarks, and important role in finance, culture, entertainment, and fashion. Landmarks such as the Statue of Liberty, the Empire State Building, and Times Square attract millions of visitors every year. New York City continues to grow and change while remaining an important symbol of opportunity and diversity.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="explore" class="place">
+                <button type="button" id="random-borough">Explore a Random Borough</button>
+            </div>
+
+            <div id="weather" class="place">
+                <h2>Current Weather</h2>
+                <p>Check the weather before you visit!</p>
+
+                <form id="weather-form">
+                    <label for="location">City</label>
+                    <input type="text" id="location" name="location" placeholder="New York" required size="20">
+                    <button type="submit">Check Weather</button>
+                </form>
+
+                <p id="weather-status" role="status"></p>
+
+                <p id="weather-results" hidden>
+                    Min Temp: <span id="temp_min"></span> °F<br>
+                    Max Temp: <span id="temp_max"></span> °F<br>
+                    Feels Like: <span id="feels_like"></span> °F
+                </p>
+            </div>
+
+            <div id="nyc-today" class="place">
+                <h2>New York City Today!</h2>
+                <div class="place-body">
+                    <table>
+                        <tr>
+                            <td>
+                                <img src="images/newnewyork.jpg" width="500" alt="Manhattan skyline with the Empire State Building in the center">
+                                <a href="https://commons.wikimedia.org/wiki/File:Midtown_Manhattan_skyline_from_the_One_World_Observatory,_New_York_City.jpg">Christian David, CC BY-SA 4.0</a>,
+                                via Wikimedia Commons. A photograph of the Manhattan skyline with the Empire State Building in the center.
+                            </td>
+                        </tr>
+                    </table>
+
+                    <div class="place-text">
+                        <p>Welcome to New York City, one of the world's most famous and exciting cities. Known as the Big Apple, NYC is a place of history, culture, architecture, art, entertainment, shopping, and extraordinary food.</p>
+
+                        <p>The city has five boroughs, each with its own character:</p>
+                        <ul>
+                            <li><strong>Manhattan:</strong> Skyscrapers, museums, Central Park and Broadway.</li>
+                            <li><strong>Brooklyn:</strong> Trendy neighborhoods, waterfront views and historic streets.</li>
+                            <li><strong>Queens:</strong> A wonderfully diverse food and cultural scene.</li>
+                            <li><strong>The Bronx:</strong> Home of Yankee Stadium and the birthplace of hip-hop.</li>
+                            <li><strong>Staten Island:</strong> Residential neighborhoods and beautiful harbor views.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="footer">
+        <h3>Group Project &copy;2026</h3>
+        <p>This project is part of a class assignment. INFO-654-05<br>
+        <a href="mailto:aghanoon@pratt.edu">Questions?</a></p>
+    </div>
 
     <script>
+        const row = "NYC ".repeat(50) + "<br>";
+        document.getElementById("wallpaper").innerHTML = row.repeat(50);
+
         const boroughPages = [
             "manhattan.html",
             "brooklyn.html",
             "queens.html",
             "bronx.html",
-            "staten-island.html"
+            "statenisland.html"
         ];
 
         document.getElementById("random-borough").addEventListener("click", function () {
             const randomIndex = Math.floor(Math.random() * boroughPages.length);
             window.location.href = boroughPages[randomIndex];
         });
+
+        const weatherForm = document.getElementById("weather-form");
+        const weatherStatus = document.getElementById("weather-status");
+        const weatherResults = document.getElementById("weather-results");
+        const weatherButton = weatherForm.querySelector("button");
+
+        weatherForm.addEventListener("submit", async function (event) {
+            event.preventDefault();
+
+            const city = document.getElementById("location").value.trim();
+            weatherResults.hidden = true;
+
+            if (!city) {
+                weatherStatus.textContent = "Enter a city to check the weather.";
+                return;
+            }
+
+            weatherStatus.textContent = "Loading weather…";
+            weatherButton.disabled = true;
+
+            const params = new URLSearchParams({
+                q: city,
+                units: "imperial",
+                appid: "74d54fd12f4329d090b28c4f4a540a56"
+            });
+
+            try {
+                const response = await fetch(
+                    "https://api.openweathermap.org/data/2.5/weather?" + params
+                );
+
+                if (!response.ok) {
+                    weatherStatus.textContent = response.status === 404
+                        ? "City not found. Check the spelling and try again."
+                        : "Weather is unavailable right now. Try again later.";
+                    return;
+                }
+
+                const data = await response.json();
+                document.getElementById("temp_min").textContent = data.main.temp_min;
+                document.getElementById("temp_max").textContent = data.main.temp_max;
+                document.getElementById("feels_like").textContent = data.main.feels_like;
+                weatherStatus.textContent = "Weather for " + data.name;
+                weatherResults.hidden = false;
+            } catch {
+                weatherStatus.textContent = "Could not load the weather. Try again later.";
+            } finally {
+                weatherButton.disabled = false;
+            }
+        });
     </script>
-</tr>
-</table>
-	<br>
-	<br>
-	<table>
-<tr>
-<td>
-  <script>
-    async function onClickSubmit(){
-      var location = document.getElementById("location").value;
-      var url = `https://api.openweathermap.org/data/2.5/weather?q=${location}&units=imperial&appid=74d54fd12f4329d090b28c4f4a540a56`
-      var response = await fetch(url);
-      var jsonData = await response.json();
-      document.getElementById("temp_min").innerText = jsonData.main.temp_min;
-      document.getElementById("temp_max").innerText = jsonData.main.temp_max;
-      document.getElementById("feels_like").innerText = jsonData.main.feels_like;
-    }
-  </script>
-<body>
 
-<h1>Current Weather</h1>
-	<p>Check the weather before you visit!</p>
-<input type="text" id="location" name="location" required size="20">
-<button type="button" id="submit" onclick="onClickSubmit()">submit</button>
-
-<div>
-  Min Temp <span id="temp_min"></span> <br>
-  Max Temp <span id="temp_max"></span> <br>
-  Feel Temp <span id="feels_like"></span> <br>
-</div>
-</td>
-</tr>
-</table>
-<h3>New York City Today!</h3> 
-<p>Welcome to New York City, one of the world's most famous and exciting cities. Known as the Big Apple, NYC is a place of history, culture, architecture, art, entertainment, shopping, and extraordinary food.
-The city has five boroughs, each with its own character:
-<strong>Manhattan</strong>: Skyscrapers, museums, Central Park and Broadway.
-<strong>Brooklyn</strong>: Trendy neighborhoods, waterfront views and historic streets.
-<strong>Queens</strong>: A wonderfully diverse food and cultural scene.
-The <strong>Bronx</strong>: Home of Yankee Stadium and the birthplace of hip-hop.
-Staten Island: Residential neighborhoods and beautiful harbor views.</p>
-
-<p>
-		<table>
-<tr>
-<td>
-<img src="images/newnewyork.jpg" style="max-width: 100%;height: auto,; alt="NYCToday"><br>
-<a href=”https://commons.wikimedia.org/wiki/File:Midtown_Manhattan_skyline_from_the_One_World_Observatory,_New_York_City.jpg”>Christian David, CC BY-SA 4.0,</a> via Wikimedia Commons - A photograph of the Manhattan skyline with the Empire State Building situated in the center.
-</td>
-</tr>
-</table>
-</p>
-</div>
-
-
-<div id="footer">
-
-<h3>Group Project &copy;2026</h1>
-	<p>This project is part of a class assignment. INFO-654-05
-	<br/><a href="mailto:aghanoon@pratt.edu">Questions?</a></p>
-
-</div> 
+</body>
+</html>
 
 </body>
 </html>
