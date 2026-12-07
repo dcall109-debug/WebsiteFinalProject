@@ -54,23 +54,19 @@ body {
 	color: #111;
 }
 
-/* ---------- Page layout: nav on the left, places on the right ---------- */
-#page {
-	display: flex;
-	align-items: flex-start;
-	gap: 30px;
-	padding: 15px 30px;
-}
+/* ---------- Original layout (used by every page) ---------- */
+#historical, #food, #touristy, #wildcard, #about { width: 100%; text-align: left; }
+
+#leftnav, #centerbody { margin: 15px; float: left; }
 
 #leftnav {
-	flex: 0 0 280px;            /* fixed-width sidebar */
-	position: sticky;           /* stays in view while scrolling */
-	top: 15px;
-	padding: 10px 20px;
 	background-color: #002790;
 	color: #FFFFFF;
 	font-family: "Lucida Console", "Courier New", monospace;
+	margin-left: 30px;
 	font-size: 20px;
+	width: 20%;
+	height: 100%;
 }
 #leftnav a:link    { color: #FFFFFF; }
 #leftnav a:visited { color: #FFFFFF; }
@@ -80,21 +76,67 @@ body {
 	font-size: 20px;
 	font-family: "Lucida Console", "Courier New", monospace;
 }
-#leftnav ul { padding-left: 20px; }
-#leftnav li { margin-bottom: 18px; }   /* replaces the <br> tags between links */
 
-#centerbody {
+#historical {
+	padding: 20px;
+	margin: 20px;
+	height: 100%;
+}
+
+#food, #touristy { height: 100%; }
+
+#wildcard {
+	padding: 20px;
+	margin: 20px;
+	background: #feed01;
+	color: #002790;
+	text-align: center;
+	height: 100%;
+}
+
+/* Keep description paragraphs short on every page */
+#historical p, #food p, #touristy p, #wildcard p {
+	max-width: 550px;
+}
+
+/* ---------- New layout: only applies to pages that use <div id="page"> ---------- */
+#page {
+	display: flex;
+	align-items: flex-start;
+	gap: 30px;
+	padding: 15px 30px;
+}
+
+#page #leftnav {
+	float: none;
+	margin: 0;
+	width: auto;
+	height: auto;
+	flex: 0 0 280px;            /* fixed-width sidebar */
+	position: sticky;           /* stays in view while scrolling */
+	top: 15px;
+	padding: 10px 20px;
+}
+#page #leftnav ul { padding-left: 20px; }
+#page #leftnav li { margin-bottom: 18px; }   /* replaces the <br> tags between links */
+
+#page #centerbody {
+	float: none;
+	margin: 0;
 	flex: 1;
 	min-width: 0;
 }
 
-/* ---------- Each place ---------- */
-.place {
+#page .place {
+	width: auto;
+	height: auto;
 	max-width: 1000px;
 	margin: 0 0 40px 0;
 	padding: 20px;
+	text-align: left;
 	background: rgba(255, 253, 253, 0.9);   /* keeps text readable over the BROOKLYN wallpaper */
 }
+#page #wildcard { background: #feed01; }
 
 .place h2 {
 	text-align: left;           /* title lines up with the left edge of the image */
@@ -113,11 +155,6 @@ body {
 	max-width: 60ch;            /* shorter, easier-to-read lines */
 }
 .place-text p:first-child { margin-top: 0; }
-
-#wildcard {
-	background: #feed01;
-	color: #002790;
-}
 
 /* ---------- Image boxes ---------- */
 table {
@@ -199,6 +236,6 @@ p {
 
 @media (max-width: 800px) {
 	#page { flex-direction: column; }
-	#leftnav { position: static; flex: none; width: 100%; }
+	#page #leftnav { position: static; flex: none; width: 100%; }
 	table, .place-body table { width: 100%; }
 }
