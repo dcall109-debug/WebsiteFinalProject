@@ -191,6 +191,12 @@ td img {
 	text-align: left;
 	font-family: 'Trebuchet MS', sans-serif;
 }
+
+.listFont {
+	font-family: Verdana, sans-serif;
+	font-size: 16px;
+}
+
 #about a:link    { color: #FFFFFF; }
 #about a:visited { color: #FFFFFF; }
 #about a:hover   { color: #F48328; }
