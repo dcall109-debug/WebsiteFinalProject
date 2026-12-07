@@ -98,7 +98,28 @@ Today, New York City is one of the most famous and influential cities in the wor
 	<table>
 <tr>
 <td>
-<a href="https://commons.wikimedia.org/wiki/File:The_City_of_New_York_(NYPL_Hades-1803645-1659285).jpg">PLACE HOLDER FOR THE WEATHER API</a>
+  <script>
+    async function onClickSubmit(){
+      var location = document.getElementById("location").value;
+      var url = `https://api.openweathermap.org/data/2.5/weather?q=${location}&units=imperial&appid=74d54fd12f4329d090b28c4f4a540a56`
+      var response = await fetch(url);
+      var jsonData = await response.json();
+      document.getElementById("temp_min").innerText = jsonData.main.temp_min;
+      document.getElementById("temp_max").innerText = jsonData.main.temp_max;
+      document.getElementById("feels_like").innerText = jsonData.main.feels_like;
+    }
+  </script>
+<body>
+
+<h1>Current weather</h1>
+<input type="text" id="location" name="location" required size="20">
+<button type="button" id="submit" onclick="onClickSubmit()">submit</button>
+
+<div>
+  Min Temp <span id="temp_min"></span> <br>
+  Max Temp <span id="temp_max"></span> <br>
+  Feel Temp <span id="feels_like"></span> <br>
+</div>
 </td>
 </tr>
 </table>
