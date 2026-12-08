@@ -1,137 +1,155 @@
-<!-- bronx.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Bronx Travel Guide</title>
-	<link rel="stylesheet" type="text/css" href="finalprojectcss.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bronx Travel Guide</title>
+    <link rel="stylesheet" type="text/css" href="finalprojectcss.css">
+
+    <style>
+        #header .subtitle {
+            font-family: Verdana, sans-serif;
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
 </head>
 
 <body>
 
-	<div id="header">
-		<h1>The Bronx</h1>
-		<h3>It's worth the trip! Filled with good food, history, and beautiful parks.</h3>
-	</div>
+    <div id="header">
+        <h1>The Bronx</h1>
+        <p class="subtitle">It's worth the trip! Filled with good food, history, and beautiful parks.</p>
+    </div>
 
-	<div id="wallpaper"></div>
-  	<script>
-    	const row = "BRONX ".repeat(50) + "<br>";
-    	document.getElementById("wallpaper").innerHTML = row.repeat(50);
-  	</script>
+    <div id="wallpaper" aria-hidden="true"></div>
+    <script>
+        const row = "BRONX ".repeat(50) + "<br>";
+        document.getElementById("wallpaper").innerHTML = row.repeat(50);
+    </script>
 
-	<div id="page">
-	
-		<div id="leftnav">
-			<p>Visit all of NYC:</p>
-			<ul>
-				<li><a href="manhattan.html"><strong>Manhattan</strong></a></li>
-				<li><a href="queens.html"><strong>Queens</strong></a></li>
-				<li><a href="brooklyn.html"><strong>Brooklyn</strong></a></li>
-				<li><a href="statenisland.html"><strong>Staten Island</strong></a></li>
-				<li><a href="index.html"><strong>NYC</strong></a> Back to home page</li>
-				<li><strong><a href="about.html">About</strong></a> Learn more about the creators of <em>NYC: Experience and Learn</em>.
-			</ul>
-		</div>
+    <div id="page">
 
-		<div id="centerbody">
+        <div id="leftnav">
+            <p>Visit all of NYC:</p>
+            <ul>
+                <li><a href="manhattan.html"><strong>Manhattan</strong></a></li>
+                <li><a href="queens.html"><strong>Queens</strong></a></li>
+                <li><a href="brooklyn.html"><strong>Brooklyn</strong></a></li>
+                <li><a href="statenisland.html"><strong>Staten Island</strong></a></li>
+                <li><a href="index.html"><strong>NYC</strong></a> Back to home page</li>
+                <li><a href="about.html"><strong>About</strong></a> Learn more about the creators of <em>NYC: Experience and Learn</em>.</li>
+            </ul>
+        </div>
 
-				<div id="historical" class="place">
-					<h2>Historical Spot: The High Bridge (originally the Aqueduct Bridge)</h2>
-					<div class="place-body">
-						<table>
-							<tr>
-								<td> 
-									<img src="images/highbridge.jpg" style="max-width:100%; height: auto,; alt="HighBridge"><br>
-									A view of the High Bridge in the distance surrounded by green leaves and bright sun. 
-									<a href="https://commons.wikimedia.org/wiki/File:HighbridgeNYC.jpg">The High Bridge, Asaavedra32</a>, 
-									<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons
-								</td>
-							</tr>
-						</table>
-					<div class="place-text">
-						<p>This is New York City's oldest standing bridge, carrying pedestrians and cyclists 140 feet above the Harlem River. 
-						The Croton Aqueduct system carried water from the Croton River in Westchester County into Manhattan. 
-						After popular demand and community action, the City undertook extensive reconstruction; the High Bridge reopened 
-						for public access and enjoyment in June 2015. When walking across, keep in mind the original piping still lies underneath!</p>
-						<p>Location: Near University Ave. & W. 170th St. (with an ADA ramp north of the intersection) 10033</p>
-					</div>
-				</div>
-			</div>
-			
-			<div id="food" class="place">
-				<h2>Food Spot: Lloyd’s Carrot Cake</h2>
-				<div class="place-body">
-					<table>
-						<tr>
-							<td> 
-								<img src="images/carrotcake.jpg" style="max-width: 100%;height: auto,; alt="CarrotCake"><br>
-								A delicious slice of carrot cake on a plate! 
-								Photo by <a href="https://unsplash.com/@orkunorcan?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Orkun Orcan</a> on <a href="https://unsplash.com/photos/a-piece-of-carrot-cake-on-a-plate-with-a-fork-EvfXG4aK9d8?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
-							</td>
-						</tr>
-					</table>
-				<div class="place-text">
-					<p>After visiting Van Cortlandt Park, stop to replenish at Lloyd’s Carrot Cake. 
-					This famous NYC family-owned bakery opened in1986, enough time to perfect the recipe. 
-					Slices are first come, first served - don’t wait!</p>
-					<p>Location: 6087 Broadway, Bronx, NY 10471</p>
-				</div>
-			</div>
-		</div>
-			
-		<div id="touristy" class="place">
-			<h2>Tourist Attraction: The Bronx Zoo</h2>
-			<div class="place-body">
-				<table>
-					<tr>
-						<td> 
-							<img src="images/bronxzoo.jpg" style="max-width: 100%;height: auto,; alt="BronxZoo"><br>
-							A photograph of the Bronx Zoo entrance sign, with green leaves and pink flowers in the background. <br>
-							<a href="https://commons.wikimedia.org/wiki/File:Bronx_Zoo_sign.jpg">Bronx Zoo, Chris Costello</a>, 
-							<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons
-						</td>
-					</tr>
-				</table>
-				<div class="place-text">
-					<p>The Bronx Zoo, one of the premier zoos in America! The Zoo is home to beloved animals from around the world, 
-					including giraffes, gorillas, and elephants. They also recreate animal habitats, giving species the most caring 
-					environment for health and rehabilitation. The Bronx Zoo is family fun and a wonderful place to experience nature 
-					and take memorable photographs!</p>
-					<p>Location: 2300 Southern Blvd, Bronx, NY 10460</p>
-				</div>
-			</div>
-		</div>
-			
-		<div id="wildcard" class="place">
-			<h2>Wild Card: Yankee Stadium</h2>
-			<div class="place-body">
-				<table>
-					<tr>
-						<td> 
-							<img src="images/yankeestadium.jpg" style="max-width: 100%;height: auto,; alt="YankeeStadium"><br>
-							An aerial view of the field at Yankee Stadium from behind home plate. 
-							<a href="https://commons.wikimedia.org/wiki/File:Yankee_Stadium_upper_deck_2010.jpg">Yankee Stadium, Matt Boulton</a>, 
-							<a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons
-						</td>
-					</tr>
-				</table>
-				<div class="place-text">
-					<p>Enjoy America’s pastime in one of the most iconic sports arenas, Yankee Stadium. 
-					When visiting during the season, take yourself out to a ballgame. Tickets vary in price, 
-					but visitors can bring their own food to keep costs low. Fun for the family, and all ages!</p>
-					<p>Location: One East 161st Street, Bronx, NY 10451</p>
-				</div>
-			</div>
-		</div>
-	</div>
-</div>
-	
-<div id="footer">
-	<h3>Amanda Ghanooni &copy;2026</h3>
-	<p>This project is part of a class assignment. INFO-654-05<br>
-	<br><a href="mailto:aghanoon@pratt.edu">Questions?</a></p>
-</div>
+        <div id="centerbody">
+
+            <div id="historical" class="place">
+                <h2>Historical Spot: The High Bridge (originally the Aqueduct Bridge)</h2>
+                <div class="place-body">
+                    <table>
+                        <tr>
+                            <td>
+                                <img src="images/highbridge.jpg"
+                                     style="max-width: 100%; height: auto;"
+                                     alt="The High Bridge in the distance, framed by green leaves"><br>
+                                A view of the High Bridge in the distance surrounded by green leaves and bright sun.
+                                <a href="https://commons.wikimedia.org/wiki/File:HighbridgeNYC.jpg">The High Bridge, Asaavedra32</a>,
+                                <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons
+                            </td>
+                        </tr>
+                    </table>
+                    <div class="place-text">
+                        <p>This is New York City's oldest standing bridge, carrying pedestrians and cyclists 140 feet above the Harlem River.
+                        The Croton Aqueduct system carried water from the Croton River in Westchester County into Manhattan.
+                        After popular demand and community action, the City undertook extensive reconstruction. The High Bridge reopened
+                        for public access and enjoyment in June 2015. When walking across, keep in mind the original piping still lies underneath!</p>
+                        <p>Location: Near University Ave. &amp; W. 170th St. (with an ADA ramp north of the intersection) 10033</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="food" class="place">
+                <h2>Food Spot: Lloyd’s Carrot Cake</h2>
+                <div class="place-body">
+                    <table>
+                        <tr>
+                            <td>
+                                <img src="images/carrotcake.jpg"
+                                     style="max-width: 100%; height: auto;"
+                                     alt="A slice of carrot cake on a plate"><br>
+                                A delicious slice of carrot cake on a plate!
+                                Photo by <a href="https://unsplash.com/@orkunorcan?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Orkun Orcan</a>
+                                on <a href="https://unsplash.com/photos/a-piece-of-carrot-cake-on-a-plate-with-a-fork-EvfXG4aK9d8?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
+                            </td>
+                        </tr>
+                    </table>
+                    <div class="place-text">
+                        <p>After visiting Van Cortlandt Park, stop to replenish at Lloyd’s Carrot Cake.
+                        This famous NYC family-owned bakery opened in 1986, enough time to perfect the recipe.
+                        Slices are first come, first served - don’t wait!</p>
+                        <p>Location: 6087 Broadway, Bronx, NY 10471</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="touristy" class="place">
+                <h2>Tourist Attraction: The Bronx Zoo</h2>
+                <div class="place-body">
+                    <table>
+                        <tr>
+                            <td>
+                                <img src="images/bronxzoo.jpg"
+                                     style="max-width: 100%; height: auto;"
+                                     alt="The Bronx Zoo entrance sign with green leaves and pink flowers"><br>
+                                A photograph of the Bronx Zoo entrance sign, with green leaves and pink flowers in the background.<br>
+                                <a href="https://commons.wikimedia.org/wiki/File:Bronx_Zoo_sign.jpg">Bronx Zoo, Chris Costello</a>,
+                                <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons
+                            </td>
+                        </tr>
+                    </table>
+                    <div class="place-text">
+                        <p>The Bronx Zoo, one of the premier zoos in America! The Zoo is home to beloved animals from around the world,
+                        including giraffes, gorillas, and elephants. They also recreate animal habitats, giving species the most caring
+                        environment for health and rehabilitation. The Bronx Zoo is family fun and a wonderful place to experience nature
+                        and take memorable photographs!</p>
+                        <p>Location: 2300 Southern Blvd, Bronx, NY 10460</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="wildcard" class="place">
+                <h2>Wild Card: Yankee Stadium</h2>
+                <div class="place-body">
+                    <table>
+                        <tr>
+                            <td>
+                                <img src="images/yankeestadium.jpg"
+                                     style="max-width: 100%; height: auto;"
+                                     alt="The field at Yankee Stadium viewed from the upper deck behind home plate"><br>
+                                An aerial view of the field at Yankee Stadium from behind home plate.
+                                <a href="https://commons.wikimedia.org/wiki/File:Yankee_Stadium_upper_deck_2010.jpg">Yankee Stadium, Matt Boulton</a>,
+                                <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons
+                            </td>
+                        </tr>
+                    </table>
+                    <div class="place-text">
+                        <p>Enjoy America’s pastime in one of the most iconic sports arenas, Yankee Stadium.
+                        When visiting during the season, take yourself out to a ballgame. Tickets vary in price,
+                        but visitors can bring their own food to keep costs low. Fun for the family, and all ages!</p>
+                        <p>Location: One East 161st Street, Bronx, NY 10451</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="footer">
+        <h3>Amanda Ghanooni &copy;2026</h3>
+        <p>This project is part of a class assignment. INFO-654-05<br>
+        <br><a href="mailto:aghanoon@pratt.edu">Questions?</a></p>
+    </div>
+
 </body>
 </html>
